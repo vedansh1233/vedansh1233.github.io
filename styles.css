@@ -552,6 +552,13 @@ h4 {
 }
 
 /* Full-width project card with a screenshot */
+.mini-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: auto;
+}
+
 .card.mini-wide {
   grid-column: 1 / -1;
 }
