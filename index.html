@@ -17,13 +17,13 @@
     <meta property="og:url" content="https://vedansh1233.github.io/" />
     <meta property="og:image" content="https://vedansh1233.github.io/assets/vedansh.jpg" />
     <meta name="twitter:card" content="summary" />
-    <meta name="theme-color" content="#0b0f17" media="(prefers-color-scheme: dark)" />
-    <meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#07090e" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -31,73 +31,107 @@
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <div class="progress" aria-hidden="true"><span></span></div>
-    <div class="cursor" aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"></span></div>
+    <div class="backdrop" aria-hidden="true"><span class="orb orb-a"></span><span class="orb orb-b"></span></div>
 
-    <header class="topbar">
-      <div class="wrap topbar-inner">
+    <!-- Floating navigation -->
+    <header class="nav-shell">
+      <nav class="nav" aria-label="Sections">
         <a class="brand" href="#top" aria-label="Vedansh Trivedi, home">
           <span class="monogram" aria-hidden="true">VT</span>
-          <span class="brand-name">Vedansh Trivedi</span>
         </a>
-        <nav aria-label="Sections">
+        <div class="nav-links">
+          <a href="#work">Work</a>
           <a href="#projects">Projects</a>
           <a href="#skills">Skills</a>
           <a href="#experience">Experience</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </div>
+        </div>
+        <a class="nav-cta" href="#contact">Hire me</a>
+      </nav>
     </header>
 
     <main id="main">
-      <!-- Hero -->
-      <section class="hero wrap" id="top">
-        <div class="hero-glow" aria-hidden="true"></div>
-        <img
-          class="portrait"
-          src="assets/vedansh.webp"
-          width="400"
-          height="400"
-          alt="Portrait of Vedansh Trivedi in a dark suit, with a LinkedIn #OpenToWork frame"
-        />
-        <div class="hero-text">
-        <p class="status"><span class="dot" aria-hidden="true"></span> Open to Java / Backend / Full Stack Developer roles</p>
-        <h1 data-split>Vedansh Trivedi</h1>
-        <p class="role">
-          Java Full Stack Developer building with
-          <span class="frame"
-            ><span class="frame-word" data-words="Spring Boot|React|REST APIs|PostgreSQL|Spring Security|JWT">Spring Boot</span
-            ><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i
-          ></span>
-        </p>
-        <p class="lede">
-          I build secure, well-tested web applications with <strong>Java, Spring Boot and React</strong>: REST APIs,
-          JWT authentication, real-time data over WebSocket, relational data with JPA/Hibernate, and clean, responsive
-          frontends. Computer Science
-          graduate (BCA, MCA) based in Noida, India.
-        </p>
-        <div class="actions">
-          <a class="btn btn-primary" href="#projects">See my work</a>
-          <a class="btn" href="https://web-production-e40695.up.railway.app/welcome" target="_blank" rel="noopener">
-            <span class="live-dot" aria-hidden="true"></span>
-            Live demo
-          </a>
-          <a class="btn" href="https://www.linkedin.com/in/vedansh-trivedi" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm7 0h3.8v1.54h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.98c0-1.19-.02-2.72-1.66-2.72-1.66 0-1.91 1.3-1.91 2.63V21h-4V9.75Z"/></svg>
-            LinkedIn
-          </a>
-          <a class="btn" href="https://github.com/vedansh1233" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
-            GitHub
-          </a>
-        </div>
-        <ul class="stack-pills" aria-label="Core stack">
-          <li>Java 21</li>
-          <li>Spring Boot</li>
-          <li>Spring Security · JWT</li>
-          <li>REST APIs</li>
-          <li>PostgreSQL</li>
-          <li>React · TypeScript</li>
-        </ul>
+      <!-- Hero: bento grid -->
+      <section class="hero wrap" id="top" aria-labelledby="hero-h">
+        <div class="bento">
+          <div class="tile tile-intro">
+            <p class="status"><span class="dot" aria-hidden="true"></span> Open to Java / Backend / Full Stack roles</p>
+            <h1 id="hero-h" data-split>Vedansh Trivedi</h1>
+            <p class="role">
+              Java Full Stack Developer building with
+              <span class="frame"
+                ><span class="frame-word" data-words="Spring Boot|React|REST APIs|PostgreSQL|Spring Security|WebSocket">Spring Boot</span></span
+              >
+            </p>
+            <p class="lede">
+              I build secure, well-tested web applications with <strong>Java, Spring Boot and React</strong>: REST APIs,
+              JWT authentication, real-time data over WebSocket, relational data with JPA/Hibernate, and clean,
+              responsive frontends.
+            </p>
+            <div class="actions">
+              <a class="btn btn-primary" href="#work">See my work <span aria-hidden="true">→</span></a>
+              <a class="btn" href="https://web-production-e40695.up.railway.app/welcome" target="_blank" rel="noopener">
+                <span class="live-dot" aria-hidden="true"></span>
+                Live demo
+              </a>
+              <a class="btn btn-icon" href="https://www.linkedin.com/in/vedansh-trivedi" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm7 0h3.8v1.54h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.98c0-1.19-.02-2.72-1.66-2.72-1.66 0-1.91 1.3-1.91 2.63V21h-4V9.75Z"/></svg>
+              </a>
+              <a class="btn btn-icon" href="https://github.com/vedansh1233" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <figure class="tile tile-portrait">
+            <img
+              src="assets/vedansh.webp"
+              width="400"
+              height="400"
+              alt="Portrait of Vedansh Trivedi in a dark suit, with a LinkedIn #OpenToWork frame"
+            />
+            <figcaption>
+              <span class="pin" aria-hidden="true"></span>
+              Noida, India · <time id="local-time">IST</time>
+            </figcaption>
+          </figure>
+
+          <div class="tile tile-code" aria-label="Code excerpt from FX Desk">
+            <div class="code-head">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="code-file">OrderFiller.java</span>
+              <span class="code-tag">simplified</span>
+            </div>
+<pre><code><span class="t-an">@Transactional</span>
+<span class="t-kw">public boolean</span> <span class="t-fn">tryFill</span>(Long orderId, BigDecimal rate) {
+  <span class="t-cm">// lock the wallet first, then re-read the order</span>
+  Wallet wallet = wallets.<span class="t-fn">findByIdForUpdate</span>(walletId);
+  LimitOrder order = orders.<span class="t-fn">findById</span>(orderId);
+  <span class="t-kw">if</span> (order.<span class="t-fn">getStatus</span>() != OPEN) <span class="t-kw">return false</span>;
+  ledger.<span class="t-fn">convert</span>(wallet, order, rate); <span class="t-cm">// rounds down</span>
+  <span class="t-kw">return true</span>;
+}</code></pre>
+          </div>
+
+          <div class="tile tile-fact">
+            <p class="fact-label">Currently</p>
+            <p class="fact-value">Junior Software Trainee</p>
+            <p class="fact-sub">Innotab Tech · Java &amp; Spring Boot</p>
+          </div>
+
+          <div class="tile tile-fact tile-numbers">
+            <div>
+              <p class="fact-num" data-count="6">6</p>
+              <p class="fact-sub">projects</p>
+            </div>
+            <div>
+              <p class="fact-num" data-count="3">3</p>
+              <p class="fact-sub">live demos</p>
+            </div>
+            <div>
+              <p class="fact-num">MCA</p>
+              <p class="fact-sub">2026</p>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -105,34 +139,84 @@
       <div class="marquee" aria-hidden="true">
         <div class="marquee-row">
           <div class="marquee-track">
-            <span>Java</span><b>✦</b><span>Spring Boot</span><b>✦</b><span>Spring Security</span><b>✦</b><span>JWT</span><b>✦</b><span>REST APIs</span><b>✦</b><span>Hibernate</span><b>✦</b><span>PostgreSQL</span><b>✦</b><span>WebSocket</span><b>✦</b><span>Flyway</span><b>✦</b>
-          </div>
-        </div>
-        <div class="marquee-row reverse">
-          <div class="marquee-track">
-            <span>React</span><b>✦</b><span>TypeScript</span><b>✦</b><span>JavaScript</span><b>✦</b><span>Tailwind CSS</span><b>✦</b><span>TanStack Query</span><b>✦</b><span>Maven</span><b>✦</b><span>JUnit</span><b>✦</b><span>Git</span><b>✦</b>
+            <span>Java 21</span><b>/</b><span>Spring Boot</span><b>/</b><span>Spring Security</span><b>/</b><span>JWT</span><b>/</b><span>REST APIs</span><b>/</b><span>Hibernate</span><b>/</b><span>PostgreSQL</span><b>/</b><span>WebSocket</span><b>/</b><span>Flyway</span><b>/</b><span>React</span><b>/</b><span>TypeScript</span><b>/</b><span>Tailwind CSS</span><b>/</b><span>JUnit</span><b>/</b>
           </div>
         </div>
       </div>
 
       <!-- Featured project -->
-      <section class="section wrap" id="projects" aria-labelledby="projects-h">
+      <section class="section wrap" id="work" aria-labelledby="work-h">
         <div class="section-head">
           <p class="eyebrow">
-            Featured project
+            <span class="eyebrow-num">01</span> Featured project
             <a class="live-badge" href="https://web-production-e40695.up.railway.app/welcome" target="_blank" rel="noopener">
               <span class="live-dot" aria-hidden="true"></span>Live
             </a>
           </p>
-          <h2 id="projects-h">FX Desk: a full stack forex and crypto trading platform</h2>
+          <h2 id="work-h">FX Desk <span class="muted">a full stack forex and crypto trading platform</span></h2>
           <p class="section-sub">
             A paper-trading app with a virtual $10,000 wallet: trade 8 major currencies and 5 cryptocurrencies at live
-            prices. Prices stream over WebSocket, limit orders fill automatically, price alerts notify you, recurring buys invest on a schedule, and every position shows its profit and loss. Try it
-            with <strong>one click, no sign-up</strong>: the demo opens a funded account with a starter portfolio.
-            Built end to end, from database migrations to UI.
+            prices. Prices stream over WebSocket, limit orders fill automatically, price alerts notify you, recurring buys
+            invest on a schedule, and every position shows its profit and loss. Try it with
+            <strong>one click, no sign-up</strong>.
           </p>
         </div>
 
+        <!-- Screenshot browser with tabs -->
+        <div class="browser" data-gallery>
+          <div class="browser-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <div class="browser-tabs" role="tablist" aria-label="FX Desk screens">
+              <button role="tab" id="t-dash" aria-controls="p-dash" aria-selected="true">Dashboard</button>
+              <button role="tab" id="t-port" aria-controls="p-port" aria-selected="false" tabindex="-1">Portfolio <span class="new-pill">New</span></button>
+              <button role="tab" id="t-dca" aria-controls="p-dca" aria-selected="false" tabindex="-1">Auto-invest</button>
+              <button role="tab" id="t-act" aria-controls="p-act" aria-selected="false" tabindex="-1">Quick trade</button>
+              <button role="tab" id="t-pal" aria-controls="p-pal" aria-selected="false" tabindex="-1">Ctrl K</button>
+              <button role="tab" id="t-cry" aria-controls="p-cry" aria-selected="false" tabindex="-1">Crypto</button>
+              <button role="tab" id="t-ord" aria-controls="p-ord" aria-selected="false" tabindex="-1">Orders</button>
+              <button role="tab" id="t-tool" aria-controls="p-tool" aria-selected="false" tabindex="-1">Tools</button>
+              <button role="tab" id="t-land" aria-controls="p-land" aria-selected="false" tabindex="-1">Landing</button>
+            </div>
+          </div>
+          <figure class="browser-panel" role="tabpanel" id="p-dash" aria-labelledby="t-dash">
+            <img src="assets/dashboard.webp" width="1440" height="900" alt="FX Desk dashboard: a live crypto price ticker, a demo wallet with an allocation bar across USD, EUR, BTC, ETH and SOL, and the start of the quick trade panel and watchlist" />
+            <figcaption>Live ticker over WebSocket, a wallet valued in real time with its allocation, and trading right on the page.</figcaption>
+          </figure>
+          <figure class="browser-panel" role="tabpanel" id="p-port" aria-labelledby="t-port" hidden>
+            <img src="assets/portfolio.webp" width="1440" height="900" loading="lazy" alt="FX Desk portfolio page: portfolio value, deposited, cash, realized and unrealized P&amp;L tiles, a 30-day chart of the current holdings, and a positions table with average cost and cost basis" />
+            <figcaption>Realized and unrealized P&amp;L per position (average-cost), and a value chart from 7 days to 1 year.</figcaption>
+          </figure>
+          <figure class="browser-panel" role="tabpanel" id="p-dca" aria-labelledby="t-dca" hidden>
+            <img src="assets/autoinvest.webp" width="1440" height="900" loading="lazy" alt="FX Desk auto-invest form for a weekly $100 Bitcoin buy, a running recurring ETH buy with pause and cancel buttons, and a leaderboard of traders ranked by return" />
+            <figcaption>Recurring buys you can pause or cancel, next to a leaderboard ranked at live prices.</figcaption>
+          </figure>
+          <figure class="browser-panel" role="tabpanel" id="p-act" aria-labelledby="t-act" hidden>
+            <img src="assets/actions.webp" width="1440" height="900" loading="lazy" alt="FX Desk dashboard actions: a quick trade panel, a watchlist of five coins with 7-day sparklines and Buy, Sell and alert buttons, open orders and alerts with progress to target, and recent activity" />
+            <figcaption>Quick trade, a watchlist with sparklines, and orders you can cancel in place.</figcaption>
+          </figure>
+          <figure class="browser-panel" role="tabpanel" id="p-pal" aria-labelledby="t-pal" hidden>
+            <img src="assets/palette.webp" width="1440" height="900" loading="lazy" alt="FX Desk command palette opened with Ctrl K: searching 'btc' lists Buy BTC and Sell BTC with the live price, and Set a price alert on BTC" />
+            <figcaption>Command palette: jump anywhere, buy, sell or set an alert from the keyboard.</figcaption>
+          </figure>
+          <figure class="browser-panel" role="tabpanel" id="p-cry" aria-labelledby="t-cry" hidden>
+            <img src="assets/crypto.webp" width="1440" height="900" loading="lazy" alt="FX Desk crypto markets: a three-month Bitcoin price chart and live prices for BTC, ETH, SOL and XRP with 24-hour change" />
+            <figcaption>Live Coinbase prices and a hand-built SVG chart with crosshair and keyboard support.</figcaption>
+          </figure>
+          <figure class="browser-panel" role="tabpanel" id="p-ord" aria-labelledby="t-ord" hidden>
+            <img src="assets/orders.webp" width="1440" height="900" loading="lazy" alt="FX Desk orders page: an open limit order with its distance to target, and two Bitcoin price alerts" />
+            <figcaption>Limit orders and price alerts, matched by a background job every 10 seconds.</figcaption>
+          </figure>
+          <figure class="browser-panel" role="tabpanel" id="p-tool" aria-labelledby="t-tool" hidden>
+            <img src="assets/tools.webp" width="1440" height="900" loading="lazy" alt="FX Desk forex toolkit: a pip value calculator showing $10 per pip and a cross-rate table of 8 currencies" />
+            <figcaption>Forex toolkit: calculators, cross rates, currency strength and correlation.</figcaption>
+          </figure>
+          <figure class="browser-panel" role="tabpanel" id="p-land" aria-labelledby="t-land" hidden>
+            <img src="assets/landing.webp" width="1440" height="900" loading="lazy" alt="FX Desk landing page: the headline 'Trade the world's markets in real time', a Try the live demo button, a live Bitcoin price card with a 30-day chart, a scrolling price ticker and animated stats" />
+            <figcaption>Landing page with a live Bitcoin chart, scrolling ticker and a one-click demo.</figcaption>
+          </figure>
+        </div>
+
+        <!-- Numbers + highlights -->
         <dl class="stats">
           <div><dt>Automated tests</dt><dd data-count="61">61</dd></div>
           <div><dt>REST endpoints + WebSocket</dt><dd data-count="28">28</dd></div>
@@ -140,151 +224,86 @@
           <div><dt>Money as <code>double</code></dt><dd data-count="0">0</dd></div>
         </dl>
 
-        <figure class="shot shot-main">
-          <div class="shot-bar" aria-hidden="true"><span></span><span></span><span></span></div>
-          <img
-            src="assets/dashboard.webp"
-            width="1440"
-            height="900"
-            alt="FX Desk dashboard: a live crypto price ticker, a $9,999.99 demo wallet with an allocation bar across USD, EUR, BTC, ETH and SOL, and the start of the quick trade panel and watchlist"
-          />
-          <figcaption>Dashboard: live ticker over WebSocket, a wallet valued in real time with its allocation, and trading right on the page.</figcaption>
-        </figure>
+        <ul class="features">
+          <li class="feature feature-wide">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 4 8-9"/><path d="M15 7h5v5"/></svg>
+            </span>
+            <h3>Profit &amp; loss <span class="new-pill">New</span></h3>
+            <p>Realized and unrealized P&amp;L per position with the average-cost method, computed by replaying the transaction ledger.</p>
+          </li>
+          <li class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg>
+            </span>
+            <h3>Recurring buys <span class="new-pill">New</span></h3>
+            <p>Dollar-cost averaging, daily to monthly, run by a scheduled job under the same row lock as trades.</p>
+          </li>
+          <li class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4Z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>
+            </span>
+            <h3>Leaderboard <span class="new-pill">New</span></h3>
+            <p>Traders ranked by return at live prices, your own rank pinned, names shortened for privacy.</p>
+          </li>
+          <li class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M2 12h4l3-8 6 16 3-8h4"/></svg>
+            </span>
+            <h3>Live prices</h3>
+            <p>Coinbase and ECB data fetched in parallel on virtual threads, pushed to every browser over a WebSocket.</p>
+          </li>
+          <li class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+            </span>
+            <h3>Safe money</h3>
+            <p><code>BigDecimal</code> with per-asset precision, rounding down, and one ledger service for every balance change.</p>
+          </li>
+          <li class="feature feature-wide">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>
+            </span>
+            <h3>One-click demo</h3>
+            <p>Creates a funded account with a starter portfolio, a limit order, an alert and a weekly recurring buy, then signs you in.</p>
+          </li>
+        </ul>
 
-        <article class="card release" aria-labelledby="release-h">
-          <p class="mini-kicker"><span class="new-pill">New</span> Latest release</p>
-          <h3 id="release-h">Portfolio analytics, auto-invest and a leaderboard</h3>
-          <ul class="release-grid">
-            <li>
-              <strong>Profit &amp; loss</strong>
-              <span>Realized and unrealized P&amp;L per position, using the average-cost method, computed by replaying the transaction ledger.</span>
-            </li>
-            <li>
-              <strong>Recurring buys (DCA)</strong>
-              <span>Buy a fixed amount daily, weekly or monthly. A scheduled job runs each plan under the same row lock as trades, skipping missed runs.</span>
-            </li>
-            <li>
-              <strong>Leaderboard</strong>
-              <span>Traders ranked by return at live prices, with your own rank pinned and names shortened for privacy.</span>
-            </li>
-          </ul>
-          <div class="shots-row">
-            <figure class="shot">
-              <img
-                src="assets/portfolio.webp"
-                width="1440"
-                height="900"
-                loading="lazy"
-                alt="FX Desk portfolio page: a $10,000 portfolio value, deposited, cash, realized and unrealized P&amp;L tiles, a 30-day chart of the current holdings, and a positions table with average cost and cost basis"
-              />
-              <figcaption>Portfolio: P&amp;L, cost basis and a value chart over 7 days to 1 year.</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="assets/autoinvest.webp"
-                width="1440"
-                height="900"
-                loading="lazy"
-                alt="FX Desk auto-invest form for a weekly $100 Bitcoin buy, a running recurring ETH buy with pause and cancel buttons, and a leaderboard of traders ranked by return"
-              />
-              <figcaption>Auto-invest plans you can pause or cancel, next to the live leaderboard.</figcaption>
-            </figure>
+        <!-- Under the hood: backend / frontend tabs -->
+        <div class="hood" data-tabs>
+          <div class="hood-head">
+            <h3>Under the hood</h3>
+            <div class="seg" role="tablist" aria-label="Stack">
+              <button role="tab" id="t-be" aria-controls="p-be" aria-selected="true">Backend · Spring Boot</button>
+              <button role="tab" id="t-fe" aria-controls="p-fe" aria-selected="false" tabindex="-1">Frontend · React</button>
+            </div>
           </div>
-        </article>
-
-        <div class="shots-row">
-          <figure class="shot">
-            <img
-              src="assets/landing.webp"
-              width="1440"
-              height="900"
-              loading="lazy"
-              alt="FX Desk landing page: the headline 'Trade the world's markets in real time', a Try the live demo button, a live Bitcoin price card with a 30-day chart, a scrolling price ticker and animated stats"
-            />
-            <figcaption>Landing page: live Bitcoin chart, scrolling ticker, and a one-click demo.</figcaption>
-          </figure>
-          <figure class="shot">
-            <img
-              src="assets/actions.webp"
-              width="1440"
-              height="900"
-              loading="lazy"
-              alt="FX Desk dashboard actions: a quick trade panel buying ETH with 1,050 US dollars, a watchlist of five coins with 7-day sparklines and Buy, Sell and alert buttons, open orders and alerts with progress to target, and recent activity"
-            />
-            <figcaption>Quick trade, a watchlist with sparklines, and orders you can cancel in place.</figcaption>
-          </figure>
-          <figure class="shot">
-            <img
-              src="assets/palette.webp"
-              width="1440"
-              height="900"
-              loading="lazy"
-              alt="FX Desk command palette opened with Ctrl K: searching 'btc' lists Buy BTC and Sell BTC with the live price, and Set a price alert on BTC"
-            />
-            <figcaption>Command palette (Ctrl K): jump anywhere, buy, sell or set an alert from the keyboard.</figcaption>
-          </figure>
-          <figure class="shot">
-            <img
-              src="assets/crypto.webp"
-              width="1440"
-              height="900"
-              loading="lazy"
-              alt="FX Desk crypto markets: a three-month Bitcoin price chart and live prices for BTC, ETH, SOL and XRP with 24-hour change"
-            />
-            <figcaption>Crypto markets: live Coinbase prices and a hand-built SVG chart.</figcaption>
-          </figure>
-          <figure class="shot">
-            <img
-              src="assets/orders.webp"
-              width="1440"
-              height="900"
-              loading="lazy"
-              alt="FX Desk orders page: an open limit order with its distance to target, and two Bitcoin price alerts"
-            />
-            <figcaption>Orders and alerts: filled automatically by a background job.</figcaption>
-          </figure>
-          <figure class="shot">
-            <img
-              src="assets/tools.webp"
-              width="1440"
-              height="900"
-              loading="lazy"
-              alt="FX Desk forex toolkit: a pip value calculator showing $10 per pip and a cross-rate table of 8 currencies"
-            />
-            <figcaption>Forex toolkit: calculators, cross rates, strength and correlation.</figcaption>
-          </figure>
-        </div>
-
-        <div class="project-grid">
-          <article class="card">
-            <h3>Backend · Spring Boot</h3>
-            <ul class="ticks">
+          <div role="tabpanel" id="p-be" aria-labelledby="t-be">
+            <ul class="ticks cols">
               <li>REST API with Java 21 and Spring Boot 3.5, documented with OpenAPI / Swagger UI</li>
               <li>Real-time prices pushed over a <strong>WebSocket</strong>; live Coinbase and ECB data fetched in parallel on virtual threads, with caching and a labelled fallback when a source is down</li>
               <li><strong>Limit orders and price alerts</strong> matched by scheduled jobs; row locks and conditional updates so a fill and a cancel can never both win</li>
               <li><strong>Recurring buys (dollar-cost averaging)</strong> run by a scheduled job, and <strong>P&amp;L analytics</strong> that replay the ledger with average-cost accounting; a leaderboard ranks traders at live prices</li>
               <li>Safe money handling: <code>BigDecimal</code> with per-asset precision (8 decimals for crypto), rounding down so no money is created, one ledger service for every balance change</li>
               <li>Stateless auth with Spring Security and JWT; BCrypt passwords; consistent JSON error responses</li>
-              <li>PostgreSQL with JPA/Hibernate and <strong>Flyway</strong> migrations</li>
+              <li>PostgreSQL with JPA/Hibernate and <strong>Flyway</strong> migrations; Docker and GitHub Actions CI</li>
               <li>61 automated tests: MockMvc integration tests, a real WebSocket test, and unit tests for the fallback logic</li>
             </ul>
-          </article>
-          <article class="card">
-            <h3>Frontend · React</h3>
-            <ul class="ticks">
+          </div>
+          <div role="tabpanel" id="p-fe" aria-labelledby="t-fe" hidden>
+            <ul class="ticks cols">
               <li>React 19 + TypeScript (strict) with Vite and Tailwind CSS</li>
               <li>One shared WebSocket feeding the TanStack Query cache, with reconnect backoff and polling fallback; prices flash as they tick</li>
               <li>Interactive SVG charts built from scratch: crosshair tooltip, keyboard navigation, screen-reader table</li>
-              <li><strong>One-click demo</strong>: creates a funded account with a starter portfolio, a limit order, an alert and a weekly recurring buy, then signs in</li>
+              <li><strong>Portfolio page</strong>: P&amp;L tiles, a value chart with 7D to 1Y ranges, a positions table with cost basis, auto-invest plans and a leaderboard</li>
               <li>Dashboard you can trade from: quick buy/sell, a watchlist with 7-day sparklines and one-tap alerts, cancellable orders, and an allocation bar</li>
-              <li><strong>Portfolio page</strong>: P&amp;L tiles, a value chart with 7D to 1Y ranges, a positions table with cost basis, auto-invest plans you can pause or cancel, and a leaderboard</li>
               <li><strong>Command palette</strong> (Ctrl K) for pages, trades and alerts, fully keyboard-driven and accessible</li>
               <li>Animated landing page: 3D-tilt price card, scroll reveals, count-up stats and an architecture diagram, with reduced-motion support</li>
               <li>Forex toolkit: pip value, position size and profit/loss calculators, cross-rate matrix, currency strength and correlation</li>
               <li>Notification bell and toasts for triggered alerts; protected routes and session restore</li>
               <li>Field-level validation errors from the API; responsive layout down to phone width</li>
             </ul>
-          </article>
+          </div>
         </div>
 
         <div class="project-links">
@@ -296,14 +315,21 @@
           <a class="btn" href="https://github.com/vedansh1233/forex-platform-web" target="_blank" rel="noopener">Frontend source</a>
           <a class="btn" href="https://api-production-d225f.up.railway.app/swagger-ui.html" target="_blank" rel="noopener">API docs</a>
         </div>
+      </section>
 
-        <h3 class="more-title">More projects</h3>
-        <div class="more-projects">
-          <article class="card mini mini-wide">
-            <div class="mini-wide-body">
-              <p class="mini-kicker">Full stack · E-commerce</p>
+      <!-- More projects -->
+      <section class="section wrap" id="projects" aria-labelledby="projects-h">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow-num">02</span> More projects</p>
+          <h2 id="projects-h">Things I've built <span class="muted">with the same care</span></h2>
+        </div>
+
+        <div class="projects">
+          <article class="project project-feature">
+            <div class="project-body">
+              <p class="project-meta"><span class="project-num">02.1</span> Full stack · E-commerce <span class="live-badge static"><span class="live-dot" aria-hidden="true"></span>Live</span></p>
               <h3>Cartwise: E-Commerce Store</h3>
-              <p class="mini-desc">A complete online store: browse and filter products, cart, checkout and order tracking, plus an admin dashboard to manage products and orders.</p>
+              <p class="project-desc">A complete online store: browse and filter products, cart, checkout and order tracking, plus an admin dashboard to manage products and orders.</p>
               <ul class="ticks">
                 <li><strong>No overselling</strong>: checkout locks product rows in a fixed order, so two buyers can never take the last unit</li>
                 <li>Orders follow a <strong>status state machine</strong> (placed, packed, shipped, delivered); cancelling returns stock</li>
@@ -311,68 +337,66 @@
                 <li>Admin dashboard with revenue, low-stock alerts and best sellers; 21 integration tests</li>
               </ul>
               <ul class="tags"><li>Spring Boot 4</li><li>Spring Security · JWT</li><li>JPA</li><li>React 19</li><li>TypeScript</li><li>Tailwind CSS</li></ul>
-              <div class="mini-links">
+              <div class="project-links-inline">
                 <a class="btn btn-primary" href="https://web-production-0b593347.up.railway.app" target="_blank" rel="noopener"><span class="live-dot" aria-hidden="true"></span> Try the live demo</a>
                 <a class="btn" href="https://github.com/vedansh1233/cartwise" target="_blank" rel="noopener">View source</a>
               </div>
             </div>
-            <figure class="shot mini-shot">
-              <img
-                src="assets/cartwise.webp"
-                width="1440"
-                height="900"
-                loading="lazy"
-                alt="Cartwise home page: a purple banner saying 'Everything you need, delivered fast', six category tiles and a row of top-rated products"
-              />
+            <figure class="project-shot">
+              <img src="assets/cartwise.webp" width="1440" height="900" loading="lazy" alt="Cartwise home page: a purple banner saying 'Everything you need, delivered fast', six category tiles and a row of top-rated products" />
             </figure>
           </article>
-          <article class="card mini">
-            <p class="mini-kicker">REST API · Analytics</p>
+
+          <article class="project">
+            <p class="project-meta"><span class="project-num">02.2</span> REST API · Analytics</p>
             <h3>Snip: URL Shortener</h3>
-            <p class="mini-desc">Shorten links with custom aliases and expiry, follow them with a 302 redirect, and track clicks.</p>
+            <p class="project-desc">Shorten links with custom aliases and expiry, follow them with a 302 redirect, and track clicks.</p>
             <ul class="ticks">
               <li>Click counts with an <strong>atomic SQL update</strong>, so concurrent clicks are never lost</li>
               <li>Secure random codes, custom aliases, 410 Gone for expired links</li>
               <li>Web UI, Swagger docs and 6 integration tests</li>
             </ul>
             <ul class="tags"><li>Spring Boot</li><li>JPA</li><li>H2 / PostgreSQL</li><li>MockMvc</li></ul>
-            <a class="btn mini-link" href="https://github.com/vedansh1233/url-shortener" target="_blank" rel="noopener">View source</a>
+            <a class="card-link" href="https://github.com/vedansh1233/url-shortener" target="_blank" rel="noopener">View source <span aria-hidden="true">↗</span></a>
           </article>
-          <article class="card mini">
-            <p class="mini-kicker">CRUD · Reports</p>
+
+          <article class="project">
+            <p class="project-meta"><span class="project-num">02.3</span> CRUD · Reports</p>
             <h3>Spendly: Expense Tracker</h3>
-            <p class="mini-desc">Record expenses by category, set a monthly budget and see where the money goes.</p>
+            <p class="project-desc">Record expenses by category, set a monthly budget and see where the money goes.</p>
             <ul class="ticks">
               <li><strong>Monthly reports</strong>: totals by category and day, average per day, budget used</li>
               <li><code>BigDecimal</code> money, validation and safe <strong>CSV export</strong></li>
               <li>Web UI, Swagger docs and 6 integration tests</li>
             </ul>
             <ul class="tags"><li>Spring Boot</li><li>JPA</li><li>Bean Validation</li><li>MockMvc</li></ul>
-            <a class="btn mini-link" href="https://github.com/vedansh1233/expense-tracker" target="_blank" rel="noopener">View source</a>
+            <a class="card-link" href="https://github.com/vedansh1233/expense-tracker" target="_blank" rel="noopener">View source <span aria-hidden="true">↗</span></a>
           </article>
-          <article class="card mini">
-            <p class="mini-kicker">Business rules · Locking</p>
+
+          <article class="project">
+            <p class="project-meta"><span class="project-num">02.4</span> Business rules · Locking</p>
             <h3>Shelf: Library Management</h3>
-            <p class="mini-desc">Catalogue books, register members, lend and return books, and charge late fines.</p>
+            <p class="project-desc">Catalogue books, register members, lend and return books, and charge late fines.</p>
             <ul class="ticks">
               <li>Lending rules: 3-book limit, no loans while overdue, ₹10/day fines</li>
               <li><strong>Pessimistic row lock</strong> so two loans can never take the last copy</li>
               <li>Web UI, Swagger docs and integration tests for the full lending flow</li>
             </ul>
             <ul class="tags"><li>Spring Boot</li><li>JPA relations</li><li>Transactions</li><li>MockMvc</li></ul>
-            <a class="btn mini-link" href="https://github.com/vedansh1233/library-management" target="_blank" rel="noopener">View source</a>
+            <a class="card-link" href="https://github.com/vedansh1233/library-management" target="_blank" rel="noopener">View source <span aria-hidden="true">↗</span></a>
           </article>
-          <article class="card mini">
-            <p class="mini-kicker">JavaScript · Website widget</p>
+
+          <article class="project">
+            <p class="project-meta"><span class="project-num">02.5</span> JavaScript · Website widget <span class="live-badge static"><span class="live-dot" aria-hidden="true"></span>Live</span></p>
             <h3>FAQ Chatbot Widget</h3>
-            <p class="mini-desc">A chat bubble for business websites that answers visitors from the FAQ and points them to the full FAQ page when it can't.</p>
+            <p class="project-desc">A chat bubble for business websites that answers visitors from the FAQ and points them to the full FAQ page when it can't.</p>
             <ul class="ticks">
               <li>Welcome message, quick replies and typing indicator</li>
               <li><strong>Matches any brand colour</strong>; full-screen chat on phones</li>
               <li>Accessible: keyboard support, screen-reader announcements, reduced motion</li>
             </ul>
             <ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Responsive</li></ul>
-            <a class="btn btn-primary mini-link" href="chatbot-demo/" target="_blank" rel="noopener"><span class="live-dot" aria-hidden="true"></span> Try the live demo</a>
+            <a class="card-link" href="chatbot-demo/" target="_blank" rel="noopener">Try the live demo <span aria-hidden="true">↗</span></a>
           </article>
         </div>
       </section>
@@ -380,32 +404,33 @@
       <!-- Skills -->
       <section class="section wrap" id="skills" aria-labelledby="skills-h">
         <div class="section-head">
-          <p class="eyebrow">Skills</p>
+          <p class="eyebrow"><span class="eyebrow-num">03</span> Skills</p>
           <h2 id="skills-h">What I work with</h2>
         </div>
-        <div class="skills-grid">
-          <div class="card">
-            <h3>Backend</h3>
+        <div class="skills">
+          <div class="skill skill-main">
+            <p class="skill-label">Backend</p>
+            <p class="skill-lead">Java and Spring are where I'm most at home: APIs, security, data and the concurrency details that keep money correct.</p>
             <ul class="tags">
               <li>Java</li><li>Spring Boot</li><li>Spring Security</li><li>JWT</li><li>REST APIs</li>
               <li>Jakarta Persistence (JPA)</li><li>Hibernate</li><li>JDBC</li><li>Bean Validation</li>
               <li>WebSocket</li><li>Scheduled jobs</li><li>Virtual threads</li><li>Concurrency &amp; locking</li>
             </ul>
           </div>
-          <div class="card">
-            <h3>Databases</h3>
+          <div class="skill">
+            <p class="skill-label">Databases</p>
             <ul class="tags"><li>PostgreSQL</li><li>MySQL</li><li>SQL</li><li>H2</li><li>Flyway migrations</li></ul>
           </div>
-          <div class="card">
-            <h3>Frontend</h3>
+          <div class="skill">
+            <p class="skill-label">Frontend</p>
             <ul class="tags">
               <li>React.js</li><li>TypeScript</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Tailwind CSS</li><li>TanStack Query</li>
             </ul>
           </div>
-          <div class="card">
-            <h3>Tools &amp; practices</h3>
+          <div class="skill skill-wide">
+            <p class="skill-label">Tools &amp; practices</p>
             <ul class="tags">
-              <li>Maven</li><li>Git &amp; GitHub</li><li>JUnit · MockMvc</li><li>Swagger / OpenAPI</li><li>Clean code</li>
+              <li>Maven</li><li>Git &amp; GitHub</li><li>JUnit · MockMvc</li><li>Swagger / OpenAPI</li><li>Docker</li><li>GitHub Actions</li><li>Clean code</li>
             </ul>
           </div>
         </div>
@@ -414,78 +439,80 @@
       <!-- Experience & education -->
       <section class="section wrap" id="experience" aria-labelledby="exp-h">
         <div class="section-head">
-          <p class="eyebrow">Background</p>
+          <p class="eyebrow"><span class="eyebrow-num">04</span> Background</p>
           <h2 id="exp-h">Experience &amp; education</h2>
         </div>
 
-        <div class="timeline-cols">
-          <div>
-            <h3 class="col-title">Experience</h3>
-            <ol class="timeline">
-              <li>
-                <p class="when">May 2026 – Present</p>
-                <h4>Junior Software Trainee</h4>
+        <div class="background">
+          <ol class="timeline" aria-label="Experience">
+            <li class="job">
+              <p class="when"><span class="now-dot" aria-hidden="true"></span>May 2026 – Present</p>
+              <div class="job-body">
+                <h3>Junior Software Trainee</h3>
                 <p class="where">Innotab Tech Pvt Ltd</p>
                 <ul class="ticks">
                   <li>Building and maintaining features for web applications with <strong>Java and Spring Boot</strong></li>
                   <li>Developing REST APIs and working with SQL databases through JPA/Hibernate</li>
                   <li>Fixing bugs, writing tests and collaborating through Git and code reviews with senior developers</li>
                 </ul>
-              </li>
-              <li>
-                <p class="when">Nov 2025 – Apr 2026 · Bhopal</p>
-                <h4>Senior Customer Service Representative</h4>
+              </div>
+            </li>
+            <li class="job">
+              <p class="when">Nov 2025 – Apr 2026<br /><span class="when-sub">Bhopal</span></p>
+              <div class="job-body">
+                <h3>Senior Customer Service Representative</h3>
                 <p class="where">Startek India · Maruti Suzuki process (email support)</p>
                 <ul class="ticks">
                   <li>Handled 60+ customer emails a day on vehicle services, bookings, complaints and product questions</li>
                   <li>Recognized as <strong>Top Performer for 4 consecutive weeks</strong> for productivity and quality</li>
                   <li>Met SLA and quality targets on a high-volume queue; coordinated with internal teams on escalations</li>
                 </ul>
-              </li>
-              <li>
-                <p class="when">Earlier</p>
-                <h4>Customer support &amp; communication</h4>
+              </div>
+            </li>
+            <li class="job">
+              <p class="when">Earlier</p>
+              <div class="job-body">
+                <h3>Customer support &amp; communication</h3>
                 <p class="where">Maxicus</p>
                 <p class="note">Customer communication and support, building the habits I bring to engineering: clear writing, ownership, and following problems through to resolution.</p>
-              </li>
-            </ol>
-          </div>
-          <div>
-            <h3 class="col-title">Education</h3>
-            <ol class="timeline">
-              <li>
+              </div>
+            </li>
+          </ol>
+
+          <aside class="edu" aria-label="Education and certification">
+            <div class="edu-card">
+              <p class="skill-label">Education</p>
+              <div class="edu-item">
                 <p class="when">Dec 2025 – Jul 2026</p>
-                <h4>Master of Computer Applications (MCA)</h4>
+                <h3>Master of Computer Applications (MCA)</h3>
                 <p class="where">Sam Global University · Computer Software Engineering</p>
-              </li>
-              <li>
+              </div>
+              <div class="edu-item">
                 <p class="when">Jan 2022 – May 2024</p>
-                <h4>Bachelor of Computer Applications (BCA)</h4>
+                <h3>Bachelor of Computer Applications (BCA)</h3>
                 <p class="where">LNCT Group of Colleges · Computer Science</p>
-              </li>
-            </ol>
-            <h3 class="col-title">Certification</h3>
-            <ul class="plain">
-              <li>HTML, CSS, and JavaScript for Web Developers</li>
-            </ul>
-          </div>
+              </div>
+            </div>
+            <div class="edu-card">
+              <p class="skill-label">Certification</p>
+              <p class="cert">HTML, CSS, and JavaScript for Web Developers</p>
+            </div>
+          </aside>
         </div>
       </section>
 
       <!-- Contact -->
       <section class="section wrap" id="contact" aria-labelledby="contact-h">
-        <div class="contact card">
-          <div>
-            <p class="eyebrow">Contact</p>
-            <h2 id="contact-h">Let's work together</h2>
-            <p class="section-sub">
-              I'm looking for Java Developer, Backend Developer or Full Stack Developer roles. The quickest way to reach
-              me is a message on LinkedIn.
-            </p>
-          </div>
+        <div class="contact">
+          <p class="eyebrow"><span class="eyebrow-num">05</span> Contact</p>
+          <h2 id="contact-h">Let's build something <span class="grad">solid</span>.</h2>
+          <p class="section-sub">
+            I'm looking for Java Developer, Backend Developer or Full Stack Developer roles. The quickest way to reach me
+            is a message on LinkedIn.
+          </p>
           <div class="actions">
-            <a class="btn btn-primary" href="https://www.linkedin.com/in/vedansh-trivedi" target="_blank" rel="noopener">Message me on LinkedIn</a>
-            <a class="btn" href="https://github.com/vedansh1233" target="_blank" rel="noopener">GitHub profile</a>
+            <a class="btn btn-primary btn-lg" href="https://www.linkedin.com/in/vedansh-trivedi" target="_blank" rel="noopener">Message me on LinkedIn <span aria-hidden="true">→</span></a>
+            <a class="btn btn-lg" href="https://github.com/vedansh1233" target="_blank" rel="noopener">GitHub profile</a>
           </div>
         </div>
       </section>
