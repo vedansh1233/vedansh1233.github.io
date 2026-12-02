@@ -11,7 +11,7 @@
     <meta property="og:title" content="Vedansh Trivedi · Java Full Stack Developer" />
     <meta
       property="og:description"
-      content="Spring Boot · React · REST APIs · PostgreSQL · Spring Security · JWT. See FX Desk, a full stack forex and crypto trading demo with live prices."
+      content="Spring Boot · React · REST APIs · PostgreSQL · Spring Security · JWT. See FX Desk, a full stack forex and crypto trading demo with live prices, P&amp;L analytics and auto-invest."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://vedansh1233.github.io/" />
@@ -127,15 +127,15 @@
           <h2 id="projects-h">FX Desk: a full stack forex and crypto trading platform</h2>
           <p class="section-sub">
             A paper-trading app with a virtual $10,000 wallet: trade 8 major currencies and 5 cryptocurrencies at live
-            prices. Prices stream over WebSocket, limit orders fill automatically, and price alerts notify you. Try it
+            prices. Prices stream over WebSocket, limit orders fill automatically, price alerts notify you, recurring buys invest on a schedule, and every position shows its profit and loss. Try it
             with <strong>one click, no sign-up</strong>: the demo opens a funded account with a starter portfolio.
             Built end to end, from database migrations to UI.
           </p>
         </div>
 
         <dl class="stats">
-          <div><dt>Automated tests</dt><dd data-count="51">51</dd></div>
-          <div><dt>REST endpoints + WebSocket</dt><dd data-count="21">21</dd></div>
+          <div><dt>Automated tests</dt><dd data-count="61">61</dd></div>
+          <div><dt>REST endpoints + WebSocket</dt><dd data-count="28">28</dd></div>
           <div><dt>Assets traded</dt><dd data-count="13">13</dd></div>
           <div><dt>Money as <code>double</code></dt><dd data-count="0">0</dd></div>
         </dl>
@@ -150,6 +150,47 @@
           />
           <figcaption>Dashboard: live ticker over WebSocket, a wallet valued in real time with its allocation, and trading right on the page.</figcaption>
         </figure>
+
+        <article class="card release" aria-labelledby="release-h">
+          <p class="mini-kicker"><span class="new-pill">New</span> Latest release</p>
+          <h3 id="release-h">Portfolio analytics, auto-invest and a leaderboard</h3>
+          <ul class="release-grid">
+            <li>
+              <strong>Profit &amp; loss</strong>
+              <span>Realized and unrealized P&amp;L per position, using the average-cost method, computed by replaying the transaction ledger.</span>
+            </li>
+            <li>
+              <strong>Recurring buys (DCA)</strong>
+              <span>Buy a fixed amount daily, weekly or monthly. A scheduled job runs each plan under the same row lock as trades, skipping missed runs.</span>
+            </li>
+            <li>
+              <strong>Leaderboard</strong>
+              <span>Traders ranked by return at live prices, with your own rank pinned and names shortened for privacy.</span>
+            </li>
+          </ul>
+          <div class="shots-row">
+            <figure class="shot">
+              <img
+                src="assets/portfolio.webp"
+                width="1440"
+                height="900"
+                loading="lazy"
+                alt="FX Desk portfolio page: a $10,000 portfolio value, deposited, cash, realized and unrealized P&amp;L tiles, a 30-day chart of the current holdings, and a positions table with average cost and cost basis"
+              />
+              <figcaption>Portfolio: P&amp;L, cost basis and a value chart over 7 days to 1 year.</figcaption>
+            </figure>
+            <figure class="shot">
+              <img
+                src="assets/autoinvest.webp"
+                width="1440"
+                height="900"
+                loading="lazy"
+                alt="FX Desk auto-invest form for a weekly $100 Bitcoin buy, a running recurring ETH buy with pause and cancel buttons, and a leaderboard of traders ranked by return"
+              />
+              <figcaption>Auto-invest plans you can pause or cancel, next to the live leaderboard.</figcaption>
+            </figure>
+          </div>
+        </article>
 
         <div class="shots-row">
           <figure class="shot">
@@ -221,10 +262,11 @@
               <li>REST API with Java 21 and Spring Boot 3.5, documented with OpenAPI / Swagger UI</li>
               <li>Real-time prices pushed over a <strong>WebSocket</strong>; live Coinbase and ECB data fetched in parallel on virtual threads, with caching and a labelled fallback when a source is down</li>
               <li><strong>Limit orders and price alerts</strong> matched by scheduled jobs; row locks and conditional updates so a fill and a cancel can never both win</li>
+              <li><strong>Recurring buys (dollar-cost averaging)</strong> run by a scheduled job, and <strong>P&amp;L analytics</strong> that replay the ledger with average-cost accounting; a leaderboard ranks traders at live prices</li>
               <li>Safe money handling: <code>BigDecimal</code> with per-asset precision (8 decimals for crypto), rounding down so no money is created, one ledger service for every balance change</li>
               <li>Stateless auth with Spring Security and JWT; BCrypt passwords; consistent JSON error responses</li>
               <li>PostgreSQL with JPA/Hibernate and <strong>Flyway</strong> migrations</li>
-              <li>51 automated tests: MockMvc integration tests, a real WebSocket test, and unit tests for the fallback logic</li>
+              <li>61 automated tests: MockMvc integration tests, a real WebSocket test, and unit tests for the fallback logic</li>
             </ul>
           </article>
           <article class="card">
@@ -233,8 +275,9 @@
               <li>React 19 + TypeScript (strict) with Vite and Tailwind CSS</li>
               <li>One shared WebSocket feeding the TanStack Query cache, with reconnect backoff and polling fallback; prices flash as they tick</li>
               <li>Interactive SVG charts built from scratch: crosshair tooltip, keyboard navigation, screen-reader table</li>
-              <li><strong>One-click demo</strong>: creates a funded account with a starter portfolio, a limit order and an alert, then signs in</li>
+              <li><strong>One-click demo</strong>: creates a funded account with a starter portfolio, a limit order, an alert and a weekly recurring buy, then signs in</li>
               <li>Dashboard you can trade from: quick buy/sell, a watchlist with 7-day sparklines and one-tap alerts, cancellable orders, and an allocation bar</li>
+              <li><strong>Portfolio page</strong>: P&amp;L tiles, a value chart with 7D to 1Y ranges, a positions table with cost basis, auto-invest plans you can pause or cancel, and a leaderboard</li>
               <li><strong>Command palette</strong> (Ctrl K) for pages, trades and alerts, fully keyboard-driven and accessible</li>
               <li>Animated landing page: 3D-tilt price card, scroll reveals, count-up stats and an architecture diagram, with reduced-motion support</li>
               <li>Forex toolkit: pip value, position size and profit/loss calculators, cross-rate matrix, currency strength and correlation</li>

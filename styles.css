@@ -1127,3 +1127,64 @@ html.lenis body {
 @media print {
   .live-badge { display: none; }
 }
+
+/* Latest release panel */
+.release {
+  position: relative;
+  margin-top: 24px;
+  overflow: hidden;
+  background:
+    radial-gradient(600px 220px at 0% 0%, var(--accent-soft), transparent 70%),
+    var(--surface);
+}
+
+.release h3 {
+  font-size: 1.25rem;
+  margin: 6px 0 18px;
+}
+
+.new-pill {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--bg);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.release-grid {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.release-grid li {
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--surface-2) 60%, transparent);
+}
+
+.release-grid strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 0.95rem;
+}
+
+.release-grid span {
+  color: var(--text-2);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+@media (min-width: 860px) {
+  .release-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
